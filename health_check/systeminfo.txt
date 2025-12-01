@@ -1,0 +1,77 @@
+
+Host Name:                     SITIMARIFAHGUNA
+OS Name:                       Microsoft Windows 11 Home Single Language
+OS Version:                    10.0.26100 N/A Build 26100
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              ACER
+Registered Organization:       N/A
+Product ID:                    00342-42783-93943-AAOEM
+Original Install Date:         03/09/2025, 08:57:24
+System Boot Time:              01/12/2025, 10:31:44
+System Manufacturer:           Acer
+System Model:                  Aspire AL15-42P
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 25 Model 80 Stepping 0 AuthenticAMD ~2000 Mhz
+BIOS Version:                  American Megatrends International, LLC. V1.23, 22/05/2025
+Windows Directory:             C:\Windows
+System Directory:              C:\Windows\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC+08:00) Kuala Lumpur, Singapore
+Total Physical Memory:         15.775 MB
+Available Physical Memory:     8.306 MB
+Virtual Memory: Max Size:      20.895 MB
+Virtual Memory: Available:     8.865 MB
+Virtual Memory: In Use:        12.030 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\SITIMARIFAHGUNA
+Hotfix(s):                     3 Hotfix(s) Installed.
+                               [01]: KB5066131
+                               [02]: KB5068861
+                               [03]: KB5067035
+Network Card(s):               4 NIC(s) Installed.
+                               [01]: Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     10.10.10.1
+                                     IP address(es)
+                                     [01]: 10.10.10.216
+                                     [02]: fe80::cdc:2d34:4189:271e
+                               [02]: TAP-Windows Adapter V9
+                                     Connection Name: McAfee VPN
+                                     Status:          Media disconnected
+                               [03]: VirtualBox Host-Only Ethernet Adapter
+                                     Connection Name: Ethernet
+                                     DHCP Enabled:    No
+                                     IP address(es)
+                                     [01]: 192.168.56.1
+                                     [02]: fe80::6f4d:c5fc:9f47:260e
+                               [04]: Wintun Userspace Tunnel
+                                     Connection Name: McAfee_VPN
+                                     DHCP Enabled:    No
+                                     IP address(es)
+                                     [01]: 10.0.5.147
+                                     [02]: fe80::8d3b:6c77:b00a:8d3d
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Audit
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
